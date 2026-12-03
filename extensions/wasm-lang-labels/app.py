@@ -61,6 +61,8 @@ class WitWorld:
 
     def run(self, request: str) -> str:
         payload = json.loads(request)
+        if payload.get("operation") == "describe":
+            return _describe()
         config = payload.get("config") or {}
         args = payload.get("args") or {}
 
@@ -81,6 +83,11 @@ class WitWorld:
             labels.setdefault(module, label)
 
         return json.dumps({"config": config})
+
+
+def _describe() -> str:
+    # This provider edits the config in place and owns no route resources.
+    return json.dumps({"config": None, "resources": []})
 
 
 def detect_language() -> str:

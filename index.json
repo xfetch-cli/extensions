@@ -47,7 +47,7 @@
     {
       "name": "wasm-lang-labels",
       "description": "Localizes module labels from LANG/LC_ALL (Python WebAssembly component)",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "kind": "config_provider",
       "runtime": "wasm",
       "guest_runtime": "component",
@@ -75,7 +75,7 @@
     {
       "name": "wasm-updates-footer",
       "description": "Appends the pending package-update count to the footer (Go WebAssembly)",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "kind": "config_provider",
       "runtime": "wasm",
       "guest_runtime": "core",

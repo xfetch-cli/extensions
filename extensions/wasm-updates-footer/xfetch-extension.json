@@ -1,7 +1,7 @@
 {
   "manifest_version": 1,
   "name": "wasm-updates-footer",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Appends the pending package-update count to the footer (Go WebAssembly)",
   "kind": "config_provider",
   "runtime": "core",
