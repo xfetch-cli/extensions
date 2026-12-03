@@ -8,5 +8,5 @@ members = [
 resolver = "2"
 
 [workspace.dependencies]
-xfetch-extension-api = { version = "0.3.1", package = "xfetch-extension-api" }
+xfetch-extension-api = { version = "0.3.2", package = "xfetch-extension-api", path = "../api/crates/extension-api" }
 

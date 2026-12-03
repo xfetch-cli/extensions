@@ -1,5 +1,15 @@
 # Changelog
 
+## Unreleased — API 0.3.2
+
+- `config-roulette` 0.2.1 implements the extension `describe`/`apply`
+  operations: `describe` returns the route list as editable resources and
+  `apply` can select a concrete route by resource id. The existing random/daily
+  behavior is unchanged when no resource is supplied.
+- Extensions touched by the new response type were bumped by one patch;
+  unchanged extensions keep their previous versions.
+- Updated to `xfetch-extension-api` 0.3.2.
+
 ## 2026-11-19 — theme-sync
 
 - Added `theme-sync`, a sandboxed WebAssembly config provider that applies the

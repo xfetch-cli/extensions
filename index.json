@@ -5,7 +5,7 @@
     {
       "name": "config-roulette",
       "description": "Xfetch extension that randomly cycles a config value from a list on each run",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "kind": "config_provider",
       "runtime": "native",
       "path": "extensions/config-roulette",
@@ -15,7 +15,7 @@
     {
       "name": "layout-override",
       "description": "Xfetch extension that overrides layout settings from the config before rendering",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "kind": "config_provider",
       "runtime": "native",
       "path": "extensions/layout-override",
@@ -25,7 +25,7 @@
     {
       "name": "theme-sync",
       "description": "Sync xfetch colors with the active equisdots palette",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "kind": "config_provider",
       "runtime": "wasm",
       "guest_runtime": "core",
@@ -64,7 +64,7 @@
     {
       "name": "wasm-night-mode",
       "description": "Dims colors outside the daytime window (WebAssembly config provider)",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "kind": "config_provider",
       "runtime": "wasm",
       "guest_runtime": "core",
