@@ -34,10 +34,11 @@ func xfetchFree(ptr, size uint32) {}
 
 // request mirrors the xfetch extension protocol v1.
 type request struct {
-	Version uint32         `json:"version"`
-	Kind    string         `json:"kind"`
-	Config  map[string]any `json:"config"`
-	Args    struct {
+	Version   uint32         `json:"version"`
+	Kind      string         `json:"kind"`
+	Config    map[string]any `json:"config"`
+	Operation string         `json:"operation"`
+	Args      struct {
 		Program  string   `json:"program"`
 		Args     []string `json:"args"`
 		Prefix   string   `json:"prefix"`
@@ -49,6 +50,11 @@ func main() {
 	var req request
 	if err := json.NewDecoder(os.Stdin).Decode(&req); err != nil {
 		os.Exit(1)
+	}
+	if req.Operation == "describe" {
+		// This provider edits the config in place and owns no route resources.
+		writeJSON(map[string]any{"config": nil, "resources": []any{}})
+		return
 	}
 	if req.Config == nil {
 		req.Config = map[string]any{}
@@ -170,7 +176,11 @@ func callHost(op string, args any) (json.RawMessage, error) {
 }
 
 func write(config map[string]any) {
-	encoded, err := json.Marshal(map[string]any{"config": config})
+	writeJSON(map[string]any{"config": config})
+}
+
+func writeJSON(response any) {
+	encoded, err := json.Marshal(response)
 	if err != nil {
 		os.Exit(1)
 	}

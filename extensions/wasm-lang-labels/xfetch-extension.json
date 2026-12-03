@@ -1,7 +1,7 @@
 {
   "manifest_version": 1,
   "name": "wasm-lang-labels",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Localizes module labels from LANG/LC_ALL (Python WebAssembly component)",
   "kind": "config_provider",
   "runtime": "component",

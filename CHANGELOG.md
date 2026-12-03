@@ -9,6 +9,8 @@
 - `layout-override` 0.2.1, `theme-sync` 0.1.1 and `wasm-night-mode` 0.2.1
   were updated for the new `ConfigProviderResponse` shape. Unchanged
   extensions keep their previous versions.
+- `wasm-lang-labels` 0.2.1 and `wasm-updates-footer` 0.2.1 answer admin
+  `describe` requests with their resource list (empty: they own no routes).
 - Updated to `xfetch-extension-api` 0.3.2.
 - Expanded `.gitignore` for Python/build residue and documented the dev-branch PR workflow.
 
