@@ -83,9 +83,7 @@ fn run() -> Result<ConfigProviderResponse, String> {
         .and_then(|value| serde_json::from_value(value.clone()).ok())
         .unwrap_or_default();
 
-    Ok(ConfigProviderResponse {
-        config: apply(&request.config, &args),
-    })
+    Ok(ConfigProviderResponse::new(apply(&request.config, &args)))
 }
 
 fn write_response(response: &ConfigProviderResponse) {

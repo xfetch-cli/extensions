@@ -56,7 +56,7 @@ fn main() {
     });
 
     match result {
-        Ok(config) => write_stdout(&ConfigProviderResponse { config }),
+        Ok(config) => write_stdout(&ConfigProviderResponse::new(config)),
         Err(_) => {
             eprintln!("layout-override: timed out");
             std::process::exit(1);

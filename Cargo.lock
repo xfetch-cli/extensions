@@ -95,8 +95,6 @@ checksum = "a2c754d6c33795a1c324727428e5a7dedb5b06195f9890bdbcba760d3e246563"
 [[package]]
 name = "xfetch-api-common"
 version = "0.3.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "d67a2db2341dd5b8d6ae933c35dcd75670b4379e206ac59ffc1f42c94021315d"
 dependencies = [
  "serde",
  "serde_json",
@@ -104,9 +102,7 @@ dependencies = [
 
 [[package]]
 name = "xfetch-extension-api"
-version = "0.3.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "58797f1ea7e1c922c7a1b66aa76210a7d96fea84a11d9ff40afcfcb4fddc2aed"
+version = "0.3.2"
 dependencies = [
  "serde",
  "serde_json",
@@ -115,7 +111,7 @@ dependencies = [
 
 [[package]]
 name = "xfetch-extension-config-roulette"
-version = "0.2.0"
+version = "0.2.1"
 dependencies = [
  "serde",
  "serde_json",
@@ -124,7 +120,7 @@ dependencies = [
 
 [[package]]
 name = "xfetch-extension-layout-override"
-version = "0.2.0"
+version = "0.2.1"
 dependencies = [
  "serde",
  "serde_json",
@@ -133,7 +129,7 @@ dependencies = [
 
 [[package]]
 name = "xfetch-extension-theme-sync"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "serde",
  "serde_json",
@@ -142,7 +138,7 @@ dependencies = [
 
 [[package]]
 name = "xfetch-extension-wasm-night-mode"
-version = "0.2.0"
+version = "0.2.1"
 dependencies = [
  "serde",
  "serde_json",

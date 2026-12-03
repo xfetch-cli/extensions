@@ -114,7 +114,7 @@ fn run() -> Result<ConfigProviderResponse, String> {
         }
     }
 
-    Ok(ConfigProviderResponse { config })
+    Ok(ConfigProviderResponse::new(config))
 }
 
 /// Current hour in the configured offset, without needing a timezone database.

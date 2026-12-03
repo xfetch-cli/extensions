@@ -1,7 +1,7 @@
 {
   "manifest_version": 1,
   "name": "wasm-night-mode",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Dims colors outside the daytime window (WebAssembly config provider)",
   "kind": "config_provider",
   "runtime": "core",
