@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased — API 0.3.2
+## 2026-12-03 — API 0.3.2
 
 - `config-roulette` 0.2.1 implements the extension `describe`/`apply`
   operations: `describe` returns the route list as editable resources and
@@ -10,6 +10,7 @@
   were updated for the new `ConfigProviderResponse` shape. Unchanged
   extensions keep their previous versions.
 - Updated to `xfetch-extension-api` 0.3.2.
+- Expanded `.gitignore` for Python/build residue and documented the dev-branch PR workflow.
 
 ## 2026-11-19 — theme-sync
 

@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.2.1
+## 2026-12-03 — 0.2.1
 
 - Added `describe`/`apply` resource support: the route list is exposed as
   editable resources and `apply` can select a concrete route by id.
