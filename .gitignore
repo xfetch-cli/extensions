@@ -1,5 +1,15 @@
 /target/
-# Built wasm artifacts (installer output)
 dist/
 !extensions/theme-sync/dist/
 !extensions/theme-sync/dist/theme-sync.wasm
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+*.tmp
+*.log

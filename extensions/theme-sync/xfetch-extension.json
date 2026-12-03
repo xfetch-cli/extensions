@@ -1,7 +1,7 @@
 {
   "manifest_version": 1,
   "name": "theme-sync",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Sync xfetch colors with the active equisdots palette",
   "kind": "config_provider",
   "runtime": "core",

@@ -14,6 +14,8 @@
   icons, logos, or even load an entirely different config file.
 </p>
 
+<p><strong>Admin:</strong> Config providers can expose editable sub-configs through <code>resources</code> in response to <code>operation: "describe"</code>.</p>
+
 <h2>Install an Extension</h2>
 
 <p>Copy the binary to the extensions directory:</p>

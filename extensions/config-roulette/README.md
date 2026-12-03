@@ -73,6 +73,21 @@ and only used for readability. You can have as many routes as you want.
 - Daily themes — same look all day, new look tomorrow
 - Rotate through 300+ configs from the test suite
 
+## TUI / admin resources
+
+xfetch 1.0.5 can inspect and edit routes through the extension admin API:
+
+```bash
+# The TUI calls these operations; this is the wire contract
+# describe -> { "resources": [{ "id": "default-full", "name": "...", "path": "..." }] }
+# apply + resource id -> selects that route
+```
+
+In `xfetch --tui`, open **Extensions → config-roulette → Enter**. Each route is
+listed with its name and path; opening one edits that JSONC in an isolated
+context and `Esc` returns to the main config without modifying it. Saving writes
+only the selected route.
+
 ## Protocol
 
 See [extensions/README.md](../../README.md#authoring-extensions) for the protocol spec.

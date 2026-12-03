@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-03 — 0.1.1
+
+- Updated for `xfetch-extension-api` 0.3.2 and the new
+  `ConfigProviderResponse` shape.
+
 ## 0.1.0
 
 - Initial `theme-sync` config provider.
