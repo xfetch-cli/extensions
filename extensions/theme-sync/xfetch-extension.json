@@ -7,7 +7,6 @@
   "runtime": "core",
   "build": "cargo build --release --target wasm32-wasip1 && mkdir -p dist && cp ../../target/wasm32-wasip1/release/xfetch-extension-theme-sync.wasm dist/theme-sync.wasm",
   "artifact": "dist/theme-sync.wasm",
-  "sha256": "1ba75c45802a066b507a42e419b3448821631e64bd52325ef7d3ab62c4638e55",
   "capabilities": {
     "fs": [
       {

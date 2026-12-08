@@ -1,7 +1,5 @@
 /target/
 dist/
-!extensions/theme-sync/dist/
-!extensions/theme-sync/dist/theme-sync.wasm
 __pycache__/
 *.py[cod]
 .venv/
