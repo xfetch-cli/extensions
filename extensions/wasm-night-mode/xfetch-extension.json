@@ -13,5 +13,7 @@
     "memory_mb": 64,
     "output_kb": 512,
     "host_call_kb": 64
-  }
+  },
+  "artifact_url": "https://github.com/xfetch-cli/extensions/releases/download/wasm-wasm-night-mode-v0.2.1/wasm-night-mode.wasm",
+  "sha256": "2d6b470cbd1ccefab9736cbc131eea7989f2002f6ee4f1fa9ae2d7cda46c06da"
 }
