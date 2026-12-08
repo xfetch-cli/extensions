@@ -9,7 +9,10 @@
   "artifact": "dist/wasm-updates-footer.wasm",
   "capabilities": {
     "exec": {
-      "allow": ["checkupdates", "pacman"]
+      "allow": [
+        "checkupdates",
+        "pacman"
+      ]
     }
   },
   "limits": {
@@ -17,5 +20,7 @@
     "memory_mb": 256,
     "output_kb": 512,
     "host_call_kb": 4096
-  }
+  },
+  "artifact_url": "https://github.com/xfetch-cli/extensions/releases/download/wasm-wasm-updates-footer-v0.2.1/wasm-updates-footer.wasm",
+  "sha256": "ce21a0edaa1a844f6ada5cf3e7fa2173df6014162706564f9cf69c19469ba8a8"
 }

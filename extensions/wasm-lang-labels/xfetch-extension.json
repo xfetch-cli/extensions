@@ -8,12 +8,18 @@
   "build": "componentize-py -d ../../../api/wit -w extension componentize app -p . -o dist/wasm-lang-labels.wasm",
   "artifact": "dist/wasm-lang-labels.wasm",
   "capabilities": {
-    "env": ["LANG", "LC_ALL", "LC_MESSAGES"]
+    "env": [
+      "LANG",
+      "LC_ALL",
+      "LC_MESSAGES"
+    ]
   },
   "limits": {
     "timeout_ms": 20000,
     "memory_mb": 256,
     "output_kb": 512,
     "host_call_kb": 64
-  }
+  },
+  "artifact_url": "https://github.com/xfetch-cli/extensions/releases/download/wasm-wasm-lang-labels-v0.2.1/wasm-lang-labels.wasm",
+  "sha256": "8a5dd4d9205f77cfbaa9470e8a447934477dfcd8cd31cb302df7e5bdf0af89c7"
 }
