@@ -15,12 +15,16 @@
         "mode": "ro"
       }
     ],
-    "env": ["HOME"]
+    "env": [
+      "HOME"
+    ]
   },
   "limits": {
     "timeout_ms": 5000,
     "memory_mb": 64,
     "output_kb": 512,
     "host_call_kb": 64
-  }
+  },
+  "artifact_url": "https://github.com/xfetch-cli/extensions/releases/download/wasm-theme-sync-v0.1.1/theme-sync.wasm",
+  "sha256": "9b9ac99d562d72d9d5e033e740eb3b4f40b19913f2d776c3b9650b200e6803a9"
 }
