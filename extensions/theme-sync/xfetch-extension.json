@@ -7,7 +7,6 @@
   "runtime": "core",
   "build": "cargo build --release --target wasm32-wasip1 && mkdir -p dist && cp ../../target/wasm32-wasip1/release/xfetch-extension-theme-sync.wasm dist/theme-sync.wasm",
   "artifact": "dist/theme-sync.wasm",
-  "sha256": "1ba75c45802a066b507a42e419b3448821631e64bd52325ef7d3ab62c4638e55",
   "capabilities": {
     "fs": [
       {
@@ -16,12 +15,16 @@
         "mode": "ro"
       }
     ],
-    "env": ["HOME"]
+    "env": [
+      "HOME"
+    ]
   },
   "limits": {
     "timeout_ms": 5000,
     "memory_mb": 64,
     "output_kb": 512,
     "host_call_kb": 64
-  }
+  },
+  "artifact_url": "https://github.com/xfetch-cli/extensions/releases/download/wasm-theme-sync-v0.1.1/theme-sync.wasm",
+  "sha256": "9b9ac99d562d72d9d5e033e740eb3b4f40b19913f2d776c3b9650b200e6803a9"
 }
