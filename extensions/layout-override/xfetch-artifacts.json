@@ -2,6 +2,10 @@
   "schema_version": 1,
   "kind": "extension",
   "artifacts": {
+    "aarch64-apple-darwin": {
+      "url": "https://github.com/xfetch-cli/extensions/releases/download/native-layout-override-v0.2.1/layout-override-aarch64-apple-darwin",
+      "sha256": "f55bb0be5f9dedbf8b19deeb14fbb861935a59726e4ef984e8c824cce4d26f0c"
+    },
     "aarch64-unknown-linux-gnu": {
       "url": "https://github.com/xfetch-cli/extensions/releases/download/native-layout-override-v0.2.1/layout-override-aarch64-unknown-linux-gnu",
       "sha256": "50ebbeba7069b9f0c1542af1fa4bdeca9d086333cd24c284e0dea7a912d8d0f2"
@@ -12,7 +16,7 @@
     },
     "x86_64-pc-windows-msvc": {
       "url": "https://github.com/xfetch-cli/extensions/releases/download/native-layout-override-v0.2.1/layout-override-x86_64-pc-windows-msvc",
-      "sha256": "da182b3c41c845f5f8cb17b74c14ed2f9302bef7e1f61d50b8b11a87a236b793"
+      "sha256": "49f7b35b5f6a1574952137dbfadef99574fa24262945de903c62edf6d697daef"
     },
     "x86_64-unknown-linux-gnu": {
       "url": "https://github.com/xfetch-cli/extensions/releases/download/native-layout-override-v0.2.1/layout-override-x86_64-unknown-linux-gnu",
