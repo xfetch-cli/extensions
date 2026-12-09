@@ -1,5 +1,26 @@
 {
   "schema_version": 1,
   "kind": "extension",
-  "artifacts": {}
+  "artifacts": {
+    "aarch64-apple-darwin": {
+      "url": "https://github.com/xfetch-cli/extensions/releases/download/native-config-roulette-v0.2.1/config-roulette-aarch64-apple-darwin",
+      "sha256": "ca3498f9b255f4e82fb1a4806c988e9b184a3ee2a20006e461e5d4d9d012b1c4"
+    },
+    "aarch64-unknown-linux-gnu": {
+      "url": "https://github.com/xfetch-cli/extensions/releases/download/native-config-roulette-v0.2.1/config-roulette-aarch64-unknown-linux-gnu",
+      "sha256": "d002d12666070d69367755e88bcf0a7282e09475ccc1a55341ed59312dc0fd28"
+    },
+    "x86_64-apple-darwin": {
+      "url": "https://github.com/xfetch-cli/extensions/releases/download/native-config-roulette-v0.2.1/config-roulette-x86_64-apple-darwin",
+      "sha256": "de1c856b1c0bd314d9d667f8704e635c4aeb0fe43d17c887b53c4b416dadd169"
+    },
+    "x86_64-pc-windows-msvc": {
+      "url": "https://github.com/xfetch-cli/extensions/releases/download/native-config-roulette-v0.2.1/config-roulette-x86_64-pc-windows-msvc",
+      "sha256": "03c178fcf6e771ecd429d10fa26c812197780bbf06ee8f6bc50160990351737c"
+    },
+    "x86_64-unknown-linux-gnu": {
+      "url": "https://github.com/xfetch-cli/extensions/releases/download/native-config-roulette-v0.2.1/config-roulette-x86_64-unknown-linux-gnu",
+      "sha256": "dfa0575fc73864c53a68a83e243aba25f1d63e688eb54147116bfaa46e687baa"
+    }
+  }
 }
