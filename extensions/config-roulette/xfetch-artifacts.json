@@ -16,7 +16,7 @@
     },
     "x86_64-pc-windows-msvc": {
       "url": "https://github.com/xfetch-cli/extensions/releases/download/native-config-roulette-v0.2.1/config-roulette-x86_64-pc-windows-msvc",
-      "sha256": "cbfd4c253da4b5f6eaa35d0482e73df48697592b02ad958f30ef4e328fcc640f"
+      "sha256": "35b43bdf0d1abba4c2e2731cb60c4444f82da7b8f4ba75f8af5fa7a993522841"
     },
     "x86_64-unknown-linux-gnu": {
       "url": "https://github.com/xfetch-cli/extensions/releases/download/native-config-roulette-v0.2.1/config-roulette-x86_64-unknown-linux-gnu",
