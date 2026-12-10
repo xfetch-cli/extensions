@@ -16,7 +16,7 @@
     },
     "x86_64-pc-windows-msvc": {
       "url": "https://github.com/xfetch-cli/extensions/releases/download/native-layout-override-v0.2.1/layout-override-x86_64-pc-windows-msvc",
-      "sha256": "49f7b35b5f6a1574952137dbfadef99574fa24262945de903c62edf6d697daef"
+      "sha256": "c743f43c41aab997472a1b4015c675de39dab9b147840bed8771d238999fa4c6"
     },
     "x86_64-unknown-linux-gnu": {
       "url": "https://github.com/xfetch-cli/extensions/releases/download/native-layout-override-v0.2.1/layout-override-x86_64-unknown-linux-gnu",
